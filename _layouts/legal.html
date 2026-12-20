@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<main class="pt-36 pb-28">
+    <article class="legal container mx-auto px-6 max-w-3xl">
+        <div class="legal-top">
+            <h1>{{ page.title }}</h1>
+            {% if page.alt_url %}<a class="legal-lang" href="{{ page.alt_url | relative_url }}" hreflang="{{ page.alt_lang }}" lang="{{ page.alt_lang }}">{{ page.alt_label }}</a>{% endif %}
+        </div>
+        {% if page.effective %}<p class="legal-meta">{{ page.effective }}</p>{% endif %}
+        {{ content }}
+    </article>
+</main>

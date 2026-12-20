@@ -30,6 +30,8 @@ deskboard_url: "https://deskboard2.com"
 snowly_url: "https://snowly.rivonlabs.com"
 bubbly_url: "https://bubbly.rivonlabs.com"
 deskwrap_url: "https://deskwrap.rivonlabs.com"
+# Shared privacy policy and support pages for apps without a site of their own (Rainy).
+# Korean: /privacy/, /support/. English: /en/privacy/, /en/support/. Each app has a section with its own anchor.
 
 # Google Analytics (GA4)
 # Set to your Measurement ID, e.g. "G-XXXXXXXXXX".
