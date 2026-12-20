@@ -63,4 +63,8 @@ alt_label: English
 
 앱은 아무것도 수집하지 않습니다. 자세한 내용은 [개인정보 처리방침의 Rainy 항목](/privacy/#rainy)을 참고하세요.
 
+### 여기서 답을 찾지 못했나요?
+
+[contact@rivonlabs.com](mailto:contact@rivonlabs.com?subject=Rainy%20%EB%AC%B8%EC%9D%98)으로 메일을 보내 주세요. 쓰고 있는 기기와 iOS · iPadOS 버전을 함께 적어 주시면 더 빨리 도와드릴 수 있습니다.
+
 </div>

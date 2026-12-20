@@ -67,4 +67,8 @@ The app collects nothing. See [Rainy in our Privacy Policy](/en/privacy/#rainy) 
 
 Not yet. The app's screens are in Korean for now.
 
+### Didn't find your answer?
+
+Email [contact@rivonlabs.com](mailto:contact@rivonlabs.com?subject=Rainy%20support). Telling us your device and its iOS or iPadOS version helps us help you faster.
+
 </div>
