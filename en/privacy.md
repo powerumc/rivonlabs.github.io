@@ -10,7 +10,7 @@ alt_label: 한국어
 effective: "Effective date: December 21, 2026"
 ---
 
-This policy explains how Rivon Labs ("we" or "the Company") handles personal information in running its apps and this website (www.rivonlabs.com, the "Website"). It covers the information required by Article 30 of Korea's Personal Information Protection Act (PIPA) and Article 13 of the EU General Data Protection Regulation (GDPR).
+This policy explains how Rivon Labs ("we" or "the Company") handles personal information in running its apps and this website ([www.rivonlabs.com](https://www.rivonlabs.com/), the "Website"). It covers the information required by Article 30 of Korea's Personal Information Protection Act (PIPA) and Article 13 of the EU General Data Protection Regulation (GDPR).
 
 **Scope:** This policy applies to the Website and to the apps listed in section 1. Apps that have their own website follow the privacy policy published there: [Snowly](https://snowly.rivonlabs.com/en/privacy/), [Bubbly](https://bubbly.rivonlabs.com/en/privacy/), [DeskWrap](https://deskwrap.rivonlabs.com/en/privacy/), [DeskBoard2](https://deskboard2.com/privacy-policy/).
 
@@ -53,8 +53,8 @@ You can use the apps without ever emailing us. We do not make automated decision
 - **Visit statistics (Google Analytics):** To improve the Website, we view visit statistics with Google Analytics, a service of Google LLC. Google Analytics uses cookies to collect information about how the Website is used, such as the pages viewed, how you arrived, device and browser information, and an approximate location inferred from your IP address. It does not collect information that directly identifies you, such as your name or email address, and we do not combine this information with other data or use it for advertising. The information is processed on Google's servers in the United States and other countries, and individual visit records are deleted after 2 months. The cookies stay in your browser for up to 2 years after your last visit. See [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites) for how Google uses this information.
 - **How to refuse:** Block cookies in your browser settings or install the [Google Analytics Opt-out Browser Add-on](https://tools.google.com/dlpage/gaoptout), and nothing will be collected. You can still use the Website without restriction.
 - **Visitors in the EU, EEA, and UK:** The legal basis for this processing is GDPR Art. 6(1)(f) (our legitimate interest in improving the Website), and you can object at any time in the ways above (Art. 21). Safeguards for international transfers are described in section 6.
-- **Fonts and styles loaded from other sites:** The Website loads fonts from Google Fonts (Google LLC) and its styling tool from the Tailwind CSS CDN (cdn.tailwindcss.com). When it does, your browser sends your IP address and browser information to those servers. We do not receive this information.
-- **Hosting and domain:** The Website is served by GitHub Pages, a service of GitHub, Inc. When you visit, GitHub may process access logs (IP address, time, and browser information) for security purposes; we do not receive these logs. GitHub's processing is governed by the [GitHub General Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Cloudflare resolves the domain name (DNS); your connection goes straight to GitHub without passing through Cloudflare.
+- **Fonts and styles loaded from other sites:** The Website loads fonts from [Google Fonts](https://fonts.google.com/faq#privacy) (Google LLC) and its styling tool from the [Tailwind CSS](https://tailwindcss.com/) CDN. When it does, your browser sends your IP address and browser information to those servers. We do not receive this information.
+- **Hosting and domain:** The Website is served by [GitHub Pages](https://pages.github.com/), a service of GitHub, Inc. When you visit, GitHub may process access logs (IP address, time, and browser information) for security purposes; we do not receive these logs. GitHub's processing is governed by the [GitHub General Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). [Cloudflare](https://www.cloudflare.com/privacypolicy/) resolves the domain name (DNS); your connection goes straight to GitHub without passing through Cloudflare.
 
 ## 5. Disclosure to third parties and processors
 
@@ -62,7 +62,7 @@ We do not provide personal information to third parties. We entrust the followin
 
 | Processor | Task |
 |---|---|
-| Google LLC | Receiving and storing email sent to our address (contact@rivonlabs.com) |
+| Google LLC | Receiving and storing email sent to our address ([contact@rivonlabs.com](mailto:contact@rivonlabs.com)) |
 | Google LLC | Website visit statistics (Google Analytics) |
 
 ## 6. International transfers
@@ -112,10 +112,10 @@ Please send questions, complaints, and requests for remedies about personal info
 
 For reports or advice about privacy violations, you can also contact:
 
-- Personal Information Infringement Report Center (KISA): privacy.kisa.or.kr, 118
-- Personal Information Dispute Mediation Committee: www.kopico.go.kr, 1833-6972
-- Supreme Prosecutors' Office: www.spo.go.kr, 1301
-- Korean National Police Agency: ecrm.police.go.kr, 182
+- Personal Information Infringement Report Center (KISA): [privacy.kisa.or.kr](https://privacy.kisa.or.kr/), [118](tel:118)
+- Personal Information Dispute Mediation Committee: [www.kopico.go.kr](https://www.kopico.go.kr/), [1833-6972](tel:1833-6972)
+- Supreme Prosecutors' Office: [www.spo.go.kr](https://www.spo.go.kr/), [1301](tel:1301)
+- Korean National Police Agency: [ecrm.police.go.kr](https://ecrm.police.go.kr/), [182](tel:182)
 
 ## 13. Changes to this policy
 

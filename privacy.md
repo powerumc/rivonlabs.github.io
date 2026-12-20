@@ -10,7 +10,7 @@ alt_label: English
 effective: "시행일: 2026년 12월 21일"
 ---
 
-Rivon Labs(이하 "회사")가 앱과 웹사이트(www.rivonlabs.com, 이하 "웹사이트")를 운영하면서 개인정보를 어떻게 다루는지 이 방침으로 알려 드립니다. 이 방침은 대한민국 「개인정보 보호법」 제30조와 EU 일반 개인정보 보호법(GDPR) 제13조가 알리게 한 내용을 함께 담았습니다.
+Rivon Labs(이하 "회사")가 앱과 웹사이트([www.rivonlabs.com](https://www.rivonlabs.com/), 이하 "웹사이트")를 운영하면서 개인정보를 어떻게 다루는지 이 방침으로 알려 드립니다. 이 방침은 대한민국 「개인정보 보호법」 제30조와 EU 일반 개인정보 보호법(GDPR) 제13조가 알리게 한 내용을 함께 담았습니다.
 
 **적용 범위:** 이 방침은 웹사이트와 아래 1에 적은 앱에 적용됩니다. 자체 웹사이트가 있는 앱은 그 웹사이트의 처리방침을 따릅니다: [Snowly](https://snowly.rivonlabs.com/ko/privacy/), [Bubbly](https://bubbly.rivonlabs.com/ko/privacy/), [DeskWrap](https://deskwrap.rivonlabs.com/privacy/), [DeskBoard2](https://deskboard2.com/privacy-policy/).
 
@@ -53,8 +53,8 @@ iPhone · iPad 앱 Rainy는 개인정보를 수집하거나 회사로 보내지 
 - **방문 통계(Google 애널리틱스):** 회사는 웹사이트를 개선하려고 Google LLC가 제공하는 Google 애널리틱스로 방문 통계를 봅니다. Google 애널리틱스는 쿠키를 써서 본 페이지, 들어온 경로, 기기 · 브라우저 정보, IP 주소로 짐작한 대략적인 위치 같은 웹사이트 이용 정보를 모읍니다. 이름이나 이메일 주소처럼 개인을 바로 알아볼 수 있는 정보는 모으지 않으며, 회사는 이 정보를 다른 정보와 결합하지 않고 광고에 쓰지 않습니다. 정보는 미국 등 국외에 있는 Google의 서버에서 처리되고, 개별 이용 기록은 2개월 뒤 지워집니다. 쿠키는 마지막 방문부터 최대 2년 동안 브라우저에 남습니다. Google이 이 정보를 쓰는 방식은 [Google 서비스를 사용하는 웹사이트 또는 앱의 정보를 Google이 사용하는 방법](https://policies.google.com/technologies/partner-sites?hl=ko)에서 볼 수 있습니다.
 - **거부하는 법:** 브라우저 설정에서 쿠키 저장을 막거나 [Google 애널리틱스 차단 브라우저 부가 기능](https://tools.google.com/dlpage/gaoptout?hl=ko)을 설치하면 수집되지 않습니다. 거부해도 웹사이트를 쓰는 데 제한은 없습니다.
 - **EU · EEA · 영국의 방문자:** 이 처리의 근거는 GDPR 제6조 ① (f)(웹사이트를 개선할 정당한 이익)이며, 위의 방법으로 언제든 반대할 수 있습니다(제21조). 국외 이전의 보호 조치는 아래 6에 있습니다.
-- **바깥에서 불러오는 글꼴과 스타일:** 웹사이트는 글꼴을 Google Fonts(Google LLC)에서, 화면 스타일 도구를 Tailwind CSS의 CDN(cdn.tailwindcss.com)에서 불러옵니다. 이때 브라우저가 해당 서버에 IP 주소와 브라우저 정보를 보냅니다. 회사는 이 정보를 받지 않습니다.
-- **호스팅과 도메인:** 웹사이트는 GitHub, Inc.의 GitHub Pages가 제공합니다. 방문하면 GitHub가 보안을 위해 접속 기록(IP 주소, 시각, 브라우저 정보)을 처리할 수 있으며, 회사는 이 기록을 받지 않습니다. GitHub의 처리는 [GitHub 개인정보 처리방침](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)을 따릅니다. 도메인 이름은 Cloudflare가 풀어 주며(DNS), 접속 내용은 Cloudflare를 거치지 않고 GitHub로 바로 갑니다.
+- **바깥에서 불러오는 글꼴과 스타일:** 웹사이트는 글꼴을 [Google Fonts](https://fonts.google.com/faq#privacy)(Google LLC)에서, 화면 스타일 도구를 [Tailwind CSS](https://tailwindcss.com/)의 CDN에서 불러옵니다. 이때 브라우저가 해당 서버에 IP 주소와 브라우저 정보를 보냅니다. 회사는 이 정보를 받지 않습니다.
+- **호스팅과 도메인:** 웹사이트는 GitHub, Inc.의 [GitHub Pages](https://pages.github.com/)가 제공합니다. 방문하면 GitHub가 보안을 위해 접속 기록(IP 주소, 시각, 브라우저 정보)을 처리할 수 있으며, 회사는 이 기록을 받지 않습니다. GitHub의 처리는 [GitHub 개인정보 처리방침](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)을 따릅니다. 도메인 이름은 [Cloudflare](https://www.cloudflare.com/privacypolicy/)가 풀어 주며(DNS), 접속 내용은 Cloudflare를 거치지 않고 GitHub로 바로 갑니다.
 
 ## 5. 제3자 제공과 처리 위탁
 
@@ -62,7 +62,7 @@ iPhone · iPad 앱 Rainy는 개인정보를 수집하거나 회사로 보내지 
 
 | 맡은 곳 | 맡긴 일 |
 |---|---|
-| Google LLC | 회사 이메일(contact@rivonlabs.com)의 수신 · 보관 |
+| Google LLC | 회사 이메일([contact@rivonlabs.com](mailto:contact@rivonlabs.com))의 수신 · 보관 |
 | Google LLC | 웹사이트 방문 통계(Google 애널리틱스) |
 
 ## 6. 국외 이전
@@ -88,7 +88,7 @@ EU · EEA · 영국에서 이전할 때의 보호 조치: 문의 이메일은 [G
 ## 8. 사용자의 권리
 
 - 사용자는 회사에 자신의 개인정보 열람, 정정, 삭제, 처리 정지를 요구할 수 있습니다(개인정보 보호법 제35조 ~ 제37조). EU · EEA · 영국의 사용자는 GDPR에 따라 열람(제15조), 정정(제16조), 삭제(제17조), 처리 제한(제18조), 이동(제20조), 반대(제21조)의 권리도 가집니다.
-- contact@rivonlabs.com으로 요청하면 됩니다. 법정대리인이나 위임받은 사람도 요청할 수 있습니다. 회사는 본인인지 확인한 뒤 10일 안에 답합니다(GDPR이 적용되면 1개월 안).
+- [contact@rivonlabs.com](mailto:contact@rivonlabs.com)으로 요청하면 됩니다. 법정대리인이나 위임받은 사람도 요청할 수 있습니다. 회사는 본인인지 확인한 뒤 10일 안에 답합니다(GDPR이 적용되면 1개월 안).
 - 앱이 기기 안에서 다루는 정보(1)는 회사에 없으므로 사용자가 직접 지웁니다. 앱을 지우면 설정이 함께 지워집니다. 구매 기록은 사용자의 Apple 계정에 남으며 Apple을 통해 관리합니다.
 - 사용자는 개인정보 보호위원회에 민원을 낼 수 있습니다. EU · EEA · 영국의 사용자는 사는 나라의 개인정보 감독기관에 민원을 낼 권리가 있습니다(GDPR 제77조).
 
@@ -112,10 +112,10 @@ EU · EEA · 영국에서 이전할 때의 보호 조치: 문의 이메일은 [G
 
 개인정보 침해에 대한 신고나 상담이 필요하면 아래 기관에 문의할 수 있습니다.
 
-- 개인정보 침해 신고센터(한국인터넷진흥원): privacy.kisa.or.kr, 국번 없이 118
-- 개인정보 분쟁조정위원회: www.kopico.go.kr, 1833-6972
-- 대검찰청: www.spo.go.kr, 국번 없이 1301
-- 경찰청: ecrm.police.go.kr, 국번 없이 182
+- 개인정보 침해 신고센터(한국인터넷진흥원): [privacy.kisa.or.kr](https://privacy.kisa.or.kr/), 국번 없이 [118](tel:118)
+- 개인정보 분쟁조정위원회: [www.kopico.go.kr](https://www.kopico.go.kr/), [1833-6972](tel:1833-6972)
+- 대검찰청: [www.spo.go.kr](https://www.spo.go.kr/), 국번 없이 [1301](tel:1301)
+- 경찰청: [ecrm.police.go.kr](https://ecrm.police.go.kr/), 국번 없이 [182](tel:182)
 
 ## 13. 이 방침의 변경
 
