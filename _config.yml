@@ -26,7 +26,7 @@ baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: rivonlabs
 github_username:  rivonlabs
-deskboard_url: "https://deskboard2.com"
+deskboard_url: "https://deskboard2.rivonlabs.com"
 snowly_url: "https://snowly.rivonlabs.com"
 bubbly_url: "https://bubbly.rivonlabs.com"
 deskwrap_url: "https://deskwrap.rivonlabs.com"

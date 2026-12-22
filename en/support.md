@@ -13,7 +13,7 @@ alt_label: 한국어
 
 If you have a question or a problem with one of our apps, email [contact@rivonlabs.com](mailto:contact@rivonlabs.com). Telling us the app name, your device, and its OS version helps us help you faster. For privacy, see our [Privacy Policy](/en/privacy/).
 
-Apps with their own website also have help there: [Snowly](https://snowly.rivonlabs.com/en/), [Bubbly](https://bubbly.rivonlabs.com/en/), [DeskWrap](https://deskwrap.rivonlabs.com/en/), [DeskBoard2](https://deskboard2.com/).
+Apps with their own website also have help there: [Snowly](https://snowly.rivonlabs.com/en/), [Bubbly](https://bubbly.rivonlabs.com/en/), [DeskWrap](https://deskwrap.rivonlabs.com/en/), [DeskBoard2](https://deskboard2.rivonlabs.com/).
 
 <div class="app-section" markdown="1">
 

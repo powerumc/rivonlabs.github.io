@@ -12,7 +12,7 @@ effective: "Effective date: December 21, 2026"
 
 This policy explains how Rivon Labs ("we" or "the Company") handles personal information in running its apps and this website ([www.rivonlabs.com](https://www.rivonlabs.com/), the "Website"). It covers the information required by Article 30 of Korea's Personal Information Protection Act (PIPA) and Article 13 of the EU General Data Protection Regulation (GDPR).
 
-**Scope:** This policy applies to the Website and to the apps listed in section 1. Apps that have their own website follow the privacy policy published there: [Snowly](https://snowly.rivonlabs.com/en/privacy/), [Bubbly](https://bubbly.rivonlabs.com/en/privacy/), [DeskWrap](https://deskwrap.rivonlabs.com/en/privacy/), [DeskBoard2](https://deskboard2.com/privacy-policy/).
+**Scope:** This policy applies to the Website and to the apps listed in section 1. Apps that have their own website follow the privacy policy published there: [Snowly](https://snowly.rivonlabs.com/en/privacy/), [Bubbly](https://bubbly.rivonlabs.com/en/privacy/), [DeskWrap](https://deskwrap.rivonlabs.com/en/privacy/), [DeskBoard2](https://deskboard2.rivonlabs.com/privacy-policy/).
 
 **In short:** The apps in section 1 have no accounts, no ads, and no usage tracking, and they send no information to us. The only personal information we receive directly is the email you send us (section 2). Only if you allow it, we view crash reports and usage statistics that Apple passes on in a form that does not identify you (section 3). The Website uses Google Analytics for visit statistics (section 4).
 

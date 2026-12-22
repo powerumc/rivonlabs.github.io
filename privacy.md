@@ -12,7 +12,7 @@ effective: "시행일: 2026년 12월 21일"
 
 Rivon Labs(이하 "회사")가 앱과 웹사이트([www.rivonlabs.com](https://www.rivonlabs.com/), 이하 "웹사이트")를 운영하면서 개인정보를 어떻게 다루는지 이 방침으로 알려 드립니다. 이 방침은 대한민국 「개인정보 보호법」 제30조와 EU 일반 개인정보 보호법(GDPR) 제13조가 알리게 한 내용을 함께 담았습니다.
 
-**적용 범위:** 이 방침은 웹사이트와 아래 1에 적은 앱에 적용됩니다. 자체 웹사이트가 있는 앱은 그 웹사이트의 처리방침을 따릅니다: [Snowly](https://snowly.rivonlabs.com/ko/privacy/), [Bubbly](https://bubbly.rivonlabs.com/ko/privacy/), [DeskWrap](https://deskwrap.rivonlabs.com/privacy/), [DeskBoard2](https://deskboard2.com/privacy-policy/).
+**적용 범위:** 이 방침은 웹사이트와 아래 1에 적은 앱에 적용됩니다. 자체 웹사이트가 있는 앱은 그 웹사이트의 처리방침을 따릅니다: [Snowly](https://snowly.rivonlabs.com/ko/privacy/), [Bubbly](https://bubbly.rivonlabs.com/ko/privacy/), [DeskWrap](https://deskwrap.rivonlabs.com/privacy/), [DeskBoard2](https://deskboard2.rivonlabs.com/privacy-policy/).
 
 **먼저 요약하면:** 아래 1의 앱에는 계정, 광고, 사용 통계 수집이 없고, 앱은 회사에 어떤 정보도 보내지 않습니다. 회사가 직접 받는 개인정보는 사용자가 보낸 문의 이메일뿐입니다(아래 2). 사용자가 허락한 경우에만 Apple이 개인을 알아볼 수 없는 형태로 전하는 앱의 충돌 기록과 사용 통계를 봅니다(아래 3). 웹사이트는 방문 통계를 위해 Google 애널리틱스를 씁니다(아래 4).
 
